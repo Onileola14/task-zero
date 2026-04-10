@@ -11,7 +11,7 @@ app.use(cors({
 app.get("/api/classify", async (req, res) => {
   // Validate the presence of the 'name' query parameter
   const { name } = req.query;
-
+// Check if 'name' is provided and is not an empty string
   if (!name || name.trim() === "") {
     return res
       .status(400)
