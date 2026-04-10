@@ -175,6 +175,9 @@ http://localhost:3000
 
 ---
 
+ Available at your primary URL -- https://task-zero-1.onrender.com/api/classify?name=john
+==> 
+
 ## ✨ Author
 
 **Salami Tunde Onileola**
